@@ -42,8 +42,8 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 - Command-Line Interfaces:  Linux Terminal, Windows Command Prompt
 - Networking:  VirtualBox Host-Only Network
 - Documentation & Version Control:  Git, GitHub
-
-  ## Project Implementation
+ 
+## Project Implementation
 
 1. **Virtualization Environment Setup:** Installed and configured Oracle VirtualBox to establish the virtualization environment.
 
@@ -105,7 +105,7 @@ Through this project, I gained practical experience in:
 - **Security Fundamentals:** Exploring basic network reconnaissance and understanding isolated lab environments.
 - **Technical Documentation:** Recording configurations, capturing screenshots, and documenting project implementation and results.
 
-  ## Disclaimer
+## Disclaimer
 
 This project was created for learning and practicing cybersecurity in a safe, controlled environment. All testing is performed only on virtual machines within my own lab. No systems or networks are tested without proper authorization.
 
