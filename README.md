@@ -10,3 +10,17 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 | Windows 11 | Windows 11 | Victim / Endpoint | Endpoint monitoring and event collection |
 | VirtualBox | Windows 11 Host | Hypervisor | Virtual machine management |
 | Network | Host-Only | Isolated Network | Communication between lab machines |
+
+## Virtualized Cybersecurity Lab Infrastructure Architecture
+             HOST COMPUTER
+                   │
+               VirtualBox
+                   │
+           Host-Only Network
+                   │
+       ┌───────────┼───────────┐
+       │           │           │
+      Kali       Ubuntu      Windows
+       │           │           │
+       └───────────┼───────────┘
+              Communication
