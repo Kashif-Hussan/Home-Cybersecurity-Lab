@@ -3,7 +3,7 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 
 ## Lab Architecture
 
-| Component | Operating System | Role | IP Address | Tools / Technologies | Purpose |
+| Component | Operating System | Role | Purpose |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | Kali Linux | Kali Linux | Attacker / Security Testing | Network reconnaissance and authorized security testing |
 | Ubuntu Server | Ubuntu Server 22.04 | Linux Server | Server administration and log analysis |
