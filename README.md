@@ -69,7 +69,7 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 
 Screenshots will be added as the project progresses.
 
-VirtualBox Configuration
+#### VirtualBox Configuration
 
 See Screenshots/01-VirtualBox/
 
@@ -77,19 +77,19 @@ See Screenshots/01-VirtualBox/
 
 See Screenshots/02-Kali-Linux/
 
-Ubuntu Server
+#### Ubuntu Server
 
 See Screenshots/03-Ubuntu-Server/
 
-Windows 11
+#### Windows 11
 
 See Screenshots/04-Windows-11/
 
-Network Testing
+#### Network Testing
 
 See Screenshots/05-Network-Testing/
 
-Final Lab Setup
+#### Final Lab Setup
 
 See Screenshots/06-Final-Setup/
 
