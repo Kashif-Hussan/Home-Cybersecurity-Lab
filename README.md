@@ -64,3 +64,37 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 9. **Technical Documentation:** Captured configuration screenshots, documented network settings, and created a virtualized infrastructure architecture diagram.
 
 10. **Version Control & Project Publishing:** Organized project documentation, configuration details, and implementation evidence using Git and GitHub.
+
+## Screenshots & Project Evidence
+
+This section showcases the configuration, deployment, and network testing of the virtualized cybersecurity lab.
+
+### 1. VirtualBox Configuration
+Overview of virtual machine creation and virtualization settings.
+
+`Screenshots/01-VirtualBox/`
+
+### 2. Kali Linux Setup
+Kali Linux installation, system configuration, and network settings.
+
+`Screenshots/02-Kali-Linux/`
+
+### 3. Ubuntu Server Setup
+Ubuntu Server installation, IP configuration, and command-line operations.
+
+`Screenshots/03-Ubuntu-Server/`
+
+### 4. Windows 11 Setup
+Windows installation, network configuration, and Event Viewer.
+
+`Screenshots/04-Windows-11/`
+
+### 5. Network Connectivity Testing
+IP address verification and communication testing between virtual machines.
+
+`Screenshots/05-Network-Testing/`
+
+### 6. Final Lab Architecture
+Complete virtual lab environment and network topology.
+
+`Screenshots/06-Final-Setup/`
