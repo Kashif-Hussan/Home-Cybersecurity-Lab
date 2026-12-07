@@ -34,3 +34,11 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
        │           │           │
        └───────────┼───────────┘
               Communication
+
+## Tools & Technologies Used
+- Virtualization: Oracle VirtualBox
+- Operating Systems: Kali Linux, Ubuntu Server 22.04 LTS, Windows 11
+- System Monitoring: Windows Event Viewer
+- Command-Line Interfaces: Linux Terminal, Windows Command Prompt
+- Networking: VirtualBox Host-Only Network
+- Documentation & Version Control: Git, GitHub
