@@ -104,3 +104,9 @@ Through this project, I gained practical experience in:
 - **Network Troubleshooting:** Verifying connectivity, testing communication, and diagnosing basic network issues.
 - **Security Fundamentals:** Exploring basic network reconnaissance and understanding isolated lab environments.
 - **Technical Documentation:** Recording configurations, capturing screenshots, and documenting project implementation and results.
+
+  ## Disclaimer
+
+This project was created for learning and practicing cybersecurity in a safe, controlled environment. All testing is performed only on virtual machines within my own lab. No systems or networks are tested without proper authorization.
+
+The purpose of this lab is to build practical cybersecurity skills while following responsible and ethical security practices.
