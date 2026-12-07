@@ -93,3 +93,14 @@ See Screenshots/05-Network-Testing/
 
 See Screenshots/06-Final-Setup/
 
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- **Virtualization:** Deploying, configuring, and managing virtual machines using Oracle VirtualBox.
+- **Network Fundamentals:** Understanding Host-Only networking and communication between virtual machines.
+- **IP Addressing & Subnetting:** Configuring static IP addresses and working with private IP address ranges.
+- **Operating Systems:** Performing basic administration and command-line operations in Kali Linux, Ubuntu Server, and Windows 11.
+- **Network Troubleshooting:** Verifying connectivity, testing communication, and diagnosing basic network issues.
+- **Security Fundamentals:** Exploring basic network reconnaissance and understanding isolated lab environments.
+- **Technical Documentation:** Recording configurations, capturing screenshots, and documenting project implementation and results.
