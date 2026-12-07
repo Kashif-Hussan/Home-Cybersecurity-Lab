@@ -36,9 +36,31 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
               Communication
 
 ## Tools & Technologies Used
-- Virtualization: Oracle VirtualBox
-- Operating Systems: Kali Linux, Ubuntu Server 22.04 LTS, Windows 11
-- System Monitoring: Windows Event Viewer
-- Command-Line Interfaces: Linux Terminal, Windows Command Prompt
-- Networking: VirtualBox Host-Only Network
-- Documentation & Version Control: Git, GitHub
+- Virtualization:  Oracle VirtualBox
+- Operating Systems:  Kali Linux, Ubuntu Server 22.04 LTS, Windows 11
+- System Monitoring:  Windows Event Viewer
+- Command-Line Interfaces:  Linux Terminal, Windows Command Prompt
+- Networking:  VirtualBox Host-Only Network
+- Documentation & Version Control:  Git, GitHub
+
+  ## Project Implementation
+
+1. **Virtualization Environment Setup:** Installed and configured Oracle VirtualBox to establish the virtualization environment.
+
+2. **Operating System Deployment:** Downloaded ISO images and installed Kali Linux, Ubuntu Server 22.04 LTS, and Windows 11.
+
+3. **Virtual Machine Configuration:** Created and configured three virtual machines, allocating appropriate CPU, RAM, and storage resources.
+
+4. **Network Infrastructure Configuration:** Established an isolated Host-Only network in VirtualBox to enable secure communication between the virtual machines.
+
+5. **IP Address Configuration:** Configured static IP addresses and subnet settings for each virtual machine to establish network communication.
+
+6. **Network Connectivity Verification:** Performed connectivity tests using ICMP (ping) to verify communication between the virtual machines.
+
+7. **System Administration & Command-Line Operations:** Practiced essential Linux and Windows commands for system management, network configuration, process monitoring, and troubleshooting.
+
+8. **System Log Exploration:** Explored Linux system logs and Windows Event Viewer to understand operating system events and basic security monitoring.
+
+9. **Technical Documentation:** Captured configuration screenshots, documented network settings, and created a virtualized infrastructure architecture diagram.
+
+10. **Version Control & Project Publishing:** Organized project documentation, configuration details, and implementation evidence using Git and GitHub.
