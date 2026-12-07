@@ -73,7 +73,7 @@ VirtualBox Configuration
 
 See Screenshots/01-VirtualBox/
 
-# Kali Linux
+### Kali Linux
 
 See Screenshots/02-Kali-Linux/
 
