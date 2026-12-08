@@ -41,7 +41,6 @@ Designed and implemented a hands-on SOC Analyst home lab using VirtualBox, Kali 
 - System Monitoring:  Windows Event Viewer
 - Command-Line Interfaces:  Linux Terminal, Windows Command Prompt
 - Networking:  VirtualBox Host-Only Network
-- Documentation & Version Control:  Git, GitHub
  
 ## Project Implementation
 
